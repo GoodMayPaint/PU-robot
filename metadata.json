@@ -1,0 +1,5 @@
+{
+  "name": "貴美塗料-PU懶人計算器",
+  "description": "A tool for chemists and engineers to calculate polyurethane formulations with multiple polyols and isocyanates, providing real-time results based on user inputs for OH value, NCO%, weights, and ratios.",
+  "requestFramePermissions": []
+}

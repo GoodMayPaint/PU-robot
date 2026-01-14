@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>貴美塗料-PU懶人計算器</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "@google/genai": "https://esm.sh/@google/genai",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<style>
+  @keyframes fadeInOut {
+    0%, 100% { opacity: 0; transform: translateY(-20px) translateX(-50%); }
+    10%, 90% { opacity: 1; transform: translateY(0) translateX(-50%); }
+  }
+  .animate-fade-in-out {
+    /* We position it relative to the left-1/2 class */
+    transform: translateX(-50%);
+    animation: fadeInOut 3s ease-in-out forwards;
+  }
+  
+  /* Hide arrows from number inputs */
+  /* For Chrome, Safari, Edge, Opera */
+  input[type=number]::-webkit-outer-spin-button,
+  input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  /* For Firefox */
+  input[type=number] {
+    -moz-appearance: textfield;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50">
+    <div id="root"></div>
+    <script type="module" src="./index.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
